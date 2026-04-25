@@ -1,0 +1,6 @@
+C:\Users\st310-03\Desktop\KonkovAA_01_13\DeviceLib\bin\Debug\DeviceLib.dll
+C:\Users\st310-03\Desktop\KonkovAA_01_13\DeviceLib\bin\Debug\DeviceLib.pdb
+C:\Users\st310-03\Desktop\KonkovAA_01_13\DeviceLib\obj\Debug\DeviceLib.csproj.AssemblyReference.cache
+C:\Users\st310-03\Desktop\KonkovAA_01_13\DeviceLib\obj\Debug\DeviceLib.csproj.CoreCompileInputs.cache
+C:\Users\st310-03\Desktop\KonkovAA_01_13\DeviceLib\obj\Debug\DeviceLib.dll
+C:\Users\st310-03\Desktop\KonkovAA_01_13\DeviceLib\obj\Debug\DeviceLib.pdb

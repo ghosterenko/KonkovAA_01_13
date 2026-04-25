@@ -1,0 +1,10 @@
+C:\Users\st310-03\Desktop\KonkovAA_01_13\KonkovAA_01_13\bin\Debug\KonkovAA_01_13.exe.config
+C:\Users\st310-03\Desktop\KonkovAA_01_13\KonkovAA_01_13\bin\Debug\KonkovAA_01_13.exe
+C:\Users\st310-03\Desktop\KonkovAA_01_13\KonkovAA_01_13\bin\Debug\KonkovAA_01_13.pdb
+C:\Users\st310-03\Desktop\KonkovAA_01_13\KonkovAA_01_13\bin\Debug\DeviceLib.dll
+C:\Users\st310-03\Desktop\KonkovAA_01_13\KonkovAA_01_13\bin\Debug\DeviceLib.pdb
+C:\Users\st310-03\Desktop\KonkovAA_01_13\KonkovAA_01_13\obj\Debug\KonkovAA_01_13.csproj.AssemblyReference.cache
+C:\Users\st310-03\Desktop\KonkovAA_01_13\KonkovAA_01_13\obj\Debug\KonkovAA_01_13.csproj.CoreCompileInputs.cache
+C:\Users\st310-03\Desktop\KonkovAA_01_13\KonkovAA_01_13\obj\Debug\KonkovAA_01_13.csproj.CopyComplete
+C:\Users\st310-03\Desktop\KonkovAA_01_13\KonkovAA_01_13\obj\Debug\KonkovAA_01_13.exe
+C:\Users\st310-03\Desktop\KonkovAA_01_13\KonkovAA_01_13\obj\Debug\KonkovAA_01_13.pdb

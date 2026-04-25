@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "test", "test.csproj", "{520D10A2-6B5B-4C74-ADF1-55CDFB899F62}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeviceLib", "..\DeviceLib\DeviceLib.csproj", "{2AADD9CA-2618-4F45-A8DA-C85597987232}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KonkovAA_01_13", "..\KonkovAA_01_13\KonkovAA_01_13.csproj", "{DA6A3E42-3BB4-4A8D-8FD8-EF92C0CB5476}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{520D10A2-6B5B-4C74-ADF1-55CDFB899F62}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{520D10A2-6B5B-4C74-ADF1-55CDFB899F62}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{520D10A2-6B5B-4C74-ADF1-55CDFB899F62}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{520D10A2-6B5B-4C74-ADF1-55CDFB899F62}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2AADD9CA-2618-4F45-A8DA-C85597987232}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AADD9CA-2618-4F45-A8DA-C85597987232}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AADD9CA-2618-4F45-A8DA-C85597987232}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AADD9CA-2618-4F45-A8DA-C85597987232}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA6A3E42-3BB4-4A8D-8FD8-EF92C0CB5476}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA6A3E42-3BB4-4A8D-8FD8-EF92C0CB5476}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA6A3E42-3BB4-4A8D-8FD8-EF92C0CB5476}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA6A3E42-3BB4-4A8D-8FD8-EF92C0CB5476}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {080DD131-AB9C-4EF7-A820-FD792FB6AA22}
+	EndGlobalSection
+EndGlobal
